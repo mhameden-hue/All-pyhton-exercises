@@ -1,72 +1,44 @@
-import math
 import random
+import json
+# Function to read lines from a text file and return them as a clean list
+def read_lines_from_file(filename):
+    file = open(filename, "r", encoding="utf-8")
+    lines = file.readlines()
+    file.close()
+
+    clean_lines = []
+    for line in lines:
+        clean_lines.append(line.strip())
+
+    return clean_lines
+# Function to read all messages from the guestbook file
+def read_guestbook(filename):
+    file = open(filename, "r", encoding="utf-8")
+    lines = file.readlines()
+    file.close()
+
+    clean_lines = []
+    for line in lines:
+        clean_lines.append(line.strip())
+
+    return clean_lines
 
 
-# Function to calculate the volume of a box
-def box_volume(width, height, depth):
-    volume = width * height * depth
-    return round(volume, 2)
+# Function to append a new message to the guestbook file
+def write_guestbook(filename, message):
+    file = open(filename, "a", encoding="utf-8")
+    file.write(message + "\n")
+    file.close()
+# Function to pick a random proverb from a list
+def get_random_proverb(proverbs_list):
+    max_index = len(proverbs_list) - 1
+    random_index = random.randint(0, max_index)
+    return proverbs_list[random_index]
+# Function to read a JSON file and return its contents as Python data
+def read_json_file(filename):
+    file = open(filename, "r", encoding="utf-8")
+    content = file.read()
+    file.close()
 
-
-# Function to calculate the volume of a ball
-def ball_volume(radius):
-    volume = (4 * math.pi * (radius ** 3)) / 3
-    return round(volume, 2)
-
-
-# Function to calculate the volume of a pipe
-def pipe_volume(radius, length):
-    volume = math.pi * (radius ** 2) * length
-    return round(volume, 2)
-# Function to print personal information without parameters
-def show_personal_info():
-    print("John Williams")
-    print("Rovaniemi")
-    print("Software engineer")
-# Function to calculate total seconds from hours, minutes, and seconds
-def count_seconds(hours, minutes, seconds):
-    total = (hours * 3600) + (minutes * 60) + seconds
-    return total
-# Function to validate an ISSN serial number and return a Boolean
-def magazine_serial_check(serial):
-    # Check if length is 9 and the middle character (index 4) is a dash
-    if len(serial) != 9 or serial[4] != "-":
-        return False
-
-    # Remove the dash from the serial
-    numbers_only = serial.replace("-", "")
-
-    # Check if the remaining string has 8 characters and all are digits
-    if len(numbers_only) != 8:
-        return False
-    elif not numbers_only.isdigit():
-        return False
-    else:
-        return True
-
-# Function to print a title and a numbered list without any if-statements
-def show_numbered_list(title, data):
-    print(title)
-    counter = 1
-    for item in data:
-        print(f"{counter}. {item}")
-        counter = counter + 1
-    print()
-
-# Function to generate 7 unique random lottery numbers between 1 and 40
-def generate_lotto():
-    lotto_numbers = []
-
-    while len(lotto_numbers) < 7:
-        number = random.randint(1, 40)
-        if number not in lotto_numbers:
-            lotto_numbers.append(number)
-
-    lotto_numbers.sort()
-    return lotto_numbers
-
-
-
-
-
-
+    data = json.loads(content)
+    return data
