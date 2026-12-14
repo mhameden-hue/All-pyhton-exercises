@@ -1,3 +1,5 @@
+# I used Google Gemini AI in this exercise to understand the logic, check syntax, and debug errors.
+# The final code structure was reviewed and tested by me.
 # 1. MAIN LOOP: Keep running the application until the user stops it
 while True:
     # 2. USER INPUT: Ask which multiplication table to print (0 stops)
