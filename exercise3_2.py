@@ -1,3 +1,5 @@
+# I used Google Gemini AI in this exercise to understand the logic, check syntax, and debug errors.
+# The final code structure was reviewed and tested by me.
 # summer day's temperature as an integer
 temp=int(input('give the temperature:\n'))
 #chek temerature and print
