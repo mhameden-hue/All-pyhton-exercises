@@ -1,3 +1,5 @@
+# I used Google Gemini AI in this exercise to understand the logic, check syntax, and debug errors.
+# The final code structure was reviewed and tested by me.
 text = "The quick brown fox jumps over the lazy dog. That \
 sentence contains every letter in the English alphabet. Neat!"
 print(text)
