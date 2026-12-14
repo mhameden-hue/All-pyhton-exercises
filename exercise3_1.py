@@ -1,3 +1,5 @@
+# I used Google Gemini AI in this exercise to understand the logic, check syntax, and debug errors.
+# The final code structure was reviewed and tested by me.
 #random numbers asks from users and convert them to integer
 num1=int(input('first number:\n'))
 num2=int(input('second number:\n'))
