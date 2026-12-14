@@ -1,3 +1,5 @@
+# I used Gemini AI to understand how to pass the list of proverbs into get_random_proverb().
+
 from functions import *
 
 # Read proverbs from the file into a list
