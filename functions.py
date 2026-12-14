@@ -1,3 +1,6 @@
+# I used Google Gemini AI in this exercise to understand the logic, check syntax, and debug errors.
+# The final code structure was reviewed and tested by me.
+
 import random
 import json
 # Function to read lines from a text file and return them as a clean list
