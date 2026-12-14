@@ -1,3 +1,5 @@
+# I used Google Gemini AI in this exercise to understand the logic, check syntax, and debug errors.
+# The final code structure was reviewed and tested by me.
 # ask for shipment type (l = letter, p = parcel)
 shipment_type =input("Letter or parcel (l/p):\n")
 
