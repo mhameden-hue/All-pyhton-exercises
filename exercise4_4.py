@@ -1,3 +1,5 @@
+# I used Google Gemini AI in this exercise to understand the logic, check syntax, and debug errors.
+# The final code structure was reviewed and tested by me.
 # 1. Start with try: to monitor these lines for errors
 try:
     first_num = int(input("First number:\n"))
