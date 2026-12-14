@@ -1,3 +1,5 @@
+# I used Google Gemini AI in this exercise to understand the logic, check syntax, and debug errors.
+# The final code structure was reviewed and tested by me.
 from PIL import Image, ImageDraw
 
 # Create a 500 x 300 image with a purple background (RGB)
