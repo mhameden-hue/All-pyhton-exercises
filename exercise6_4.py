@@ -1,3 +1,5 @@
+# I used Google Gemini AI in this exercise to understand the logic, check syntax, and debug errors.
+# The final code structure was reviewed and tested by me.
 # 1. LIST OF PRODUCTS (Copy-paste from Moodle)
 products = [
     "K1565_2017_ST7745", "T2432_2019_FE84",
