@@ -1,3 +1,5 @@
+# I used Google Gemini AI in this exercise to understand the logic, check syntax, and debug errors.
+# The final code structure was reviewed and tested by me.
 # 1. INPUT AMOUNT: Ask how many students took the exam
 students = int(input("How many students?\n"))
 
