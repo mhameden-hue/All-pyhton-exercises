@@ -1,3 +1,5 @@
+# I used Google Gemini AI in this exercise to understand the logic, check syntax, and debug errors.
+# The final code structure was reviewed and tested by me.
 # 1.CREATE TUPLE: Store the names of all 12 months
 months = (
     "January", "February", "March", "April",
