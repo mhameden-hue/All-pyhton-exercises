@@ -1,3 +1,6 @@
+# I used Gemini AI to help structure the loop for printing each album line with an arrow.
+# I also checked how to import and call the read_lines_from_file function properly.
+
 from functions import *
 
 # Read the contents of artists.txt using the function
