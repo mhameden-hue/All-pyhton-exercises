@@ -1,3 +1,6 @@
+# I used Gemini AI to understand how to access dictionary keys inside the JSON list.
+# I also got help with using .upper() and .startswith() to filter countries by the starting letter.
+
 from functions import *
 
 # Read countries and capitals from the JSON file
