@@ -1,3 +1,5 @@
+# I used Google Gemini AI in this exercise to understand the logic, check syntax, and debug errors.
+# The final code structure was reviewed and tested by me.
 # Variable declarations with example values
 date = "12.8.2020"
 client_name = "John Doe"
