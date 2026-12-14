@@ -1,3 +1,5 @@
+# I used Google Gemini AI in this exercise to understand the logic, check syntax, and debug errors.
+# The final code structure was reviewed and tested by me.
 # CREATE DICTIONARY: Store movie information as key-value pairs
 movie = {
     "name": "Pulp Fiction",
