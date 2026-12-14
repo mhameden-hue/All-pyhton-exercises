@@ -1,3 +1,6 @@
+# I used Gemini AI to help organize the if/elif conditions for reading and writing to the guestbook.
+# I had some trouble passing the filename and message arguments to write_guestbook().
+
 from functions import *
 
 # Ask the user whether they want to read or write
