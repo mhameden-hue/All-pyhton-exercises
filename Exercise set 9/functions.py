@@ -29,20 +29,20 @@ def count_seconds(hours, minutes, seconds):
     return total
 # Function to validate an ISSN serial number and return a Boolean
 def magazine_serial_check(serial):
+    is_valid = True
+
     # Check if length is 9 and the middle character (index 4) is a dash
     if len(serial) != 9 or serial[4] != "-":
-        return False
-
-    # Remove the dash from the serial
-    numbers_only = serial.replace("-", "")
-
-    # Check if the remaining string has 8 characters and all are digits
-    if len(numbers_only) != 8:
-        return False
-    elif not numbers_only.isdigit():
-        return False
+        is_valid = False
     else:
-        return True
+        # Remove the dash from the serial
+        numbers_only = serial.replace("-", "")
+
+        # Check if the remaining string has 8 characters and all are digits
+        if len(numbers_only) != 8 or not numbers_only.isdigit():
+            is_valid = False
+
+    return is_valid
 
 # Function to print a title and a numbered list without any if-statements
 def show_numbered_list(title, data):
